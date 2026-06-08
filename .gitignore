@@ -1,0 +1,6 @@
+/chrome_db_old
+/.claude/*  
+/.vscode
+/3.11_venv
+**/__pycache__/
+.env
